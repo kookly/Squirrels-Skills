@@ -117,8 +117,18 @@ In Codex, open Plugins, find the provider below and install or enable it if avai
 
 These ship with this Codex environment. Check the installed Codex version and restart if missing. Leave the managed system directory intact.
 
+## New installations
+
+This section records new skills detected on my Mac. Entries stay here for future restores even if I later uninstall a skill.
+
+| Skill | How to restore |
+| --- | --- |
+<!-- skills-sync:end -->
+
+For personal skills without a verified source, restore the complete folder from a trusted backup into the indicated user skills directory. Check for SKILL.md and skip existing names. For plugins, enable the named provider in Codex. Verify with `/skills`.
+
 ## Refresh this catalog
 
-> Update kookly/codex-skills from my current Codex skills. Compare the live list with this README, check both personal skill folders, verify sources and installed revisions, and update the counts, links, setup notes and date. Preserve manual notes. Flag uncertain removals and unverified sources. Commit only the documentation and summarize the changes.
+> Update kookly/Squirrels-Skills from my current Codex skills. Compare the live list with this README, check both personal skill folders, verify sources and installed revisions, and update the counts, links, setup notes and date. Preserve manual notes. Flag uncertain removals and unverified sources. Commit only the documentation and summarize the changes.
 
 Keep pins tied to installed versions. Updating the catalog leaves installed software unchanged. Use GitHub commit history to see previous inventories.
